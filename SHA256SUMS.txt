@@ -1,0 +1,2 @@
+69f6653eec52f1eacc0f1d173111435d9c362246e787bdc85d8d3fba207c088a  garlic-ps4-mcp-2.2.0-github-source.zip
+776abffb8a1d70f32b39712668f6e0a569590c2754182cd6058fbcb4514c4f52  garlic-ps4-mcp-2.2.0-plugin.zip
