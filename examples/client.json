@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "garlic-ps4": {
+      "command": "node",
+      "args": [
+        "<ABSOLUTE-PLUGIN-DIRECTORY>/server.mjs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "GARLIC_BASE_URL": "http://<PRIVATE-IP>:<PORT>",
+  "GARLIC_API_KEY": "",
+  "GARLIC_MODEL_9B": "Qwen3.5-9B",
+  "GARLIC_MODEL_27B": "Ternary Bonsai 2.5 27B"
+}

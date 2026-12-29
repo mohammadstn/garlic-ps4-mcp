@@ -1,0 +1,15 @@
+{
+  "kind": "quota",
+  "track": "C",
+  "group": "group-01",
+  "window": "five_hour",
+  "before": 0,
+  "after": 0,
+  "before_time": "2027-01-01T00:00:00Z",
+  "after_time": "2027-01-01T00:01:00Z",
+  "reset_time": "2027-01-01T05:00:00Z",
+  "rounding": 1,
+  "unrelated_activity": false,
+  "model": "REPLACE",
+  "reasoning": "REPLACE"
+}

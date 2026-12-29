@@ -1,0 +1,128 @@
+{
+    "version":  21,
+    "revision_max_tokens":  4096,
+    "adaptive":  {
+                     "enabled":  false,
+                     "min_samples":  20,
+                     "min_acceptance_gain":  0.15
+                 },
+    "profiles":  {
+                     "structured_extraction":  {
+                                                   "model":  "qwen9b",
+                                                   "thinking":  true,
+                                                   "max_tokens":  2048
+                                               },
+                     "structured_transformation":  {
+                                                       "model":  "qwen9b",
+                                                       "thinking":  true,
+                                                       "max_tokens":  3072
+                                                   },
+                     "complex_transformation":  {
+                                                    "model":  "qwen9b",
+                                                    "thinking":  true,
+                                                    "max_tokens":  4096
+                                                },
+                     "technical_documentation":  {
+                                                     "model":  "qwen9b",
+                                                     "thinking":  true,
+                                                     "max_tokens":  3072
+                                                 },
+                     "document_analysis":  {
+                                               "model":  "qwen9b",
+                                               "thinking":  true,
+                                               "max_tokens":  3072
+                                           },
+                     "log_analysis":  {
+                                          "model":  "qwen9b",
+                                          "thinking":  true,
+                                          "max_tokens":  2048
+                                      },
+                     "small_implementation":  {
+                                                  "model":  "qwen9b",
+                                                  "thinking":  true,
+                                                  "max_tokens":  4096
+                                              },
+                     "debugging":  {
+                                       "model":  "qwen9b",
+                                       "thinking":  true,
+                                       "max_tokens":  3072
+                                   },
+                     "unit_tests":  {
+                                        "model":  "qwen9b",
+                                        "thinking":  false,
+                                        "max_tokens":  2048
+                                    },
+                     "simple_formatting":  {
+                                               "model":  "qwen9b",
+                                               "thinking":  false,
+                                               "max_tokens":  512
+                                           },
+                     "basic_transformation":  {
+                                                  "model":  "qwen9b",
+                                                  "thinking":  false,
+                                                  "max_tokens":  1024
+                                              },
+                     "test_vectors":  {
+                                          "model":  "qwen9b",
+                                          "thinking":  false,
+                                          "max_tokens":  1024
+                                      },
+                     "second_opinion":  {
+                                            "model":  "qwen9b",
+                                            "thinking":  true,
+                                            "max_tokens":  3072
+                                        },
+                     "architecture":  {
+                                          "model":  "supervisor"
+                                      },
+                     "security":  {
+                                      "model":  "supervisor"
+                                  },
+                     "ambiguous_requirements":  {
+                                                    "model":  "supervisor"
+                                                },
+                     "complex_integration":  {
+                                                 "model":  "supervisor"
+                                             },
+                     "simple_extraction":  {
+                                               "model":  "qwen9b",
+                                               "thinking":  false,
+                                               "max_tokens":  2048
+                                           },
+                     "classification":  {
+                                            "model":  "qwen9b",
+                                            "thinking":  false,
+                                            "max_tokens":  2048
+                                        },
+                     "data_transformation":  {
+                                                 "model":  "qwen9b",
+                                                 "thinking":  false,
+                                                 "max_tokens":  2048
+                                             },
+                     "summarization":  {
+                                           "model":  "qwen9b",
+                                           "thinking":  false,
+                                           "max_tokens":  2048
+                                       },
+                     "documentation":  {
+                                           "model":  "qwen9b",
+                                           "thinking":  false,
+                                           "max_tokens":  2048
+                                       },
+                     "code_generation":  {
+                                             "model":  "qwen9b",
+                                             "thinking":  true,
+                                             "max_tokens":  2048
+                                         },
+                     "complex_reasoning":  {
+                                               "model":  "qwen9b",
+                                               "thinking":  true,
+                                               "max_tokens":  2048
+                                           },
+                     "structured_json":  {
+                                             "model":  "qwen9b",
+                                             "thinking":  false,
+                                             "max_tokens":  2048
+                                         }
+                 }
+}

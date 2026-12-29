@@ -1,0 +1,14 @@
+{
+  "name": "garlic-ps4-mcp",
+  "version": "2.2.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "doctor": "node doctor.mjs",
+    "dashboard": "node dashboard.mjs"
+  }
+}

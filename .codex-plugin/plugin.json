@@ -1,0 +1,23 @@
+{
+  "interface": {
+    "displayName": "Garlic PS4",
+    "shortDescription": "Local Garlic LLM tools",
+    "longDescription": "Community Edition with worker presets, Garlic Doctor and local monitoring for Garlic LLM.",
+    "developerName": "Personal",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Check Garlic LLM health."
+  },
+  "name": "garlic-ps4",
+  "version": "2.2.0",
+  "description": "Local Garlic LLM bridge for PS4 with diagnostics, monitoring and worker presets.",
+  "author": {
+    "name": "Personal"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
